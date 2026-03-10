@@ -1,0 +1,43 @@
+:root {
+    --color-dark-100: #1f2937;
+    --color-light-100: #ffffff;
+    --primary-color: #3469db;
+    --secondary-color: rgb(227, 227, 227);
+    font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+*{
+    :hover{
+        outline: tomato solid 1px;
+    }
+}
+
+body{
+    margin: 0;
+}
+
+.navbar {
+    background-color: var(--color-dark-100);
+    color: var(--color-light-100);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-items-wrapper{
+    display: flex;
+    gap: 1.25rem;
+}
+
+.navbar-items-wrapper a{
+    text-decoration: none;
+    color: var(--color-light-100);
+}
+
+.navbar-items-wrapper a:hover{
+        text-decoration: underline;
+}
+
+.hero-header{
+    font-size: 2.5rem;
+}
